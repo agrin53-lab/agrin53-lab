@@ -36,15 +36,15 @@ I'm a full-stack engineer who designs, builds and runs **complete business syste
 <td width="50%" valign="top">
 
 **🏥 National EHR platform**<br/>
-<sub>Java 21 · Spring Boot · microservices · Flyway</sub><br/>
+<sub>🏛️ Healthcare · 🌐 Web · ⚙️ Microservices</sub><br/>
 Multilingual, standards-based electronic health records for the Kurdistan Region. Twelve services cover patient identity, encounters, consent, prescriptions, lab, imaging and audit.
 
 </td>
 <td width="50%" valign="top">
 
 **🛍️ Shayda Group platform**<br/>
-<sub>NestJS · Express · PostgreSQL · MySQL · Flutter · Next.js</sub><br/>
-POS and inventory for cosmetics, fashion and home stores, plus a customer super-app, a clinic system, a POS↔store sync engine and a Rust device-security agent.
+<sub>🏬 Retail · 🌐 Web · 📱 Mobile · 🖥️ Desktop</sub><br/>
+POS and inventory for cosmetics, fashion and home stores, plus a customer super-app, a clinic system, a store sync engine and a device-security agent.
 
 </td>
 </tr>
@@ -52,63 +52,63 @@ POS and inventory for cosmetics, fashion and home stores, plus a customer super-
 <td valign="top">
 
 **🍝 Restaurant ERP**<br/>
-<sub>FastAPI · React · TypeScript</sub><br/>
-A modular monolith that runs a restaurant end to end. It covers POS, kitchen, inventory, purchasing, accounting, staff, reservations, delivery platforms and printing.
+<sub>🍽️ Hospitality · 🌐 Web · 🖨️ Printing</sub><br/>
+Runs a restaurant end to end. It covers POS, kitchen, inventory, purchasing, accounting, staff, reservations, delivery platforms and receipts.
 
 </td>
 <td valign="top">
 
 **🛒 Supermarket SaaS**<br/>
-<sub>pnpm monorepo · TypeScript · Docker</sub><br/>
-Multi-tenant POS, inventory, purchasing, finance and reports. It has subscriptions, dual currency (IQD/USD), rotating refresh tokens and strict tenant isolation.
+<sub>🏪 Retail · ☁️ SaaS · 🏢 Multi-tenant</sub><br/>
+POS, inventory, purchasing, finance and reports for many markets on one platform. Includes subscriptions and IQD/USD dual currency.
 
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-**🔨 BestBid: live auctions**<br/>
-<sub>NestJS · React · Flutter</sub><br/>
-A live-auction platform for Iraq with an API, an admin panel and a mobile app, running in cash-on-delivery mode.
-
-</td>
 <td valign="top">
 
 **🌸 Flower import ERP**<br/>
-<sub>Turborepo · TypeScript · E2E tests</sub><br/>
-Import, wholesale and shop trade with landed costs, FIFO stock lots and exact per-line profit. Balances are kept in USD, IQD and IRR, in four languages.
+<sub>📦 Wholesale · 🌐 Web · 💱 Multi-currency</sub><br/>
+Import, wholesale and shop trade with landed costs, FIFO stock and exact per-line profit. Balances are kept in USD, IQD and IRR, in four languages.
 
 </td>
-</tr>
-<tr>
 <td valign="top">
 
 **🎮 Creator community app**<br/>
-<sub>Flutter · Flame · NestJS · Next.js</sub><br/>
-A fan community for a Kurdish YouTube crew with profiles, a feed, points and mini-games, plus the group's official website and casting forms.
-
-</td>
-<td valign="top">
-
-**💆 Laser clinic desktop POS**<br/>
-<sub>Electron · React · Express · PostgreSQL</sub><br/>
-An offline-first desktop app with invoices, services, offers, shifts, expenses, reports and fine-grained permissions.
+<sub>🎬 Media · 📱 Mobile · 🕹️ Mini-games</sub><br/>
+A fan community for a Kurdish YouTube crew with profiles, a feed, points and games, plus the group's official website and casting forms.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**🏨 Hotel · 🏊 Pool & spa · 🕒 Attendance**<br/>
-<sub>React · Express · Vue · FastAPI · MySQL</sub><br/>
-Hotel bookings with no double-booking, pool and sauna finance and payroll, and ZKTeco biometric attendance with payroll and break compliance.
+**💆 Laser clinic POS**<br/>
+<sub>🩺 Clinics · 🖥️ Desktop · 📴 Offline-first</sub><br/>
+A desktop app with invoices, services, offers, shifts, expenses, reports and fine-grained permissions.
 
 </td>
 <td valign="top">
 
-**🧠 Kurdish NLP word game · 🔬 SHA-256 research**<br/>
-<sub>Python · fastText · SAT/SMT solvers</sub><br/>
-A daily semantic word game for Sorani built on word vectors, and a structural cryptanalysis study of SHA-256 with solver-based experiments.
+**🏨 Hotel & 🏊 pool management**<br/>
+<sub>🛎️ Hospitality · 🌐 Web · 📱 Mobile-friendly</sub><br/>
+Room bookings with no double-booking, check-in and check-out, plus pool, sauna and spa finance, HR and payroll.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🕒 Biometric attendance**<br/>
+<sub>👥 HR · 🔌 Hardware · 📊 Payroll</sub><br/>
+Live ZKTeco fingerprint devices across branches, with payroll, break-room compliance and reports.
+
+</td>
+<td valign="top">
+
+**🧠 Kurdish word game · 🔬 Crypto research**<br/>
+<sub>🤖 AI / NLP · 🔐 Security</sub><br/>
+A daily Sorani word game driven by word meaning, and a structural study of SHA-256 with solver-based experiments.
 
 </td>
 </tr>
@@ -118,24 +118,20 @@ A daily semantic word game for Sorani built on word vectors, and a structural cr
 
 ---
 
-### 🧰 Tech stack
+### ⚡ What I can build for you
 
 <p align="center">
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,dart,java,python,rust,html,css&perline=8" alt="Languages" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2200&pause=600&color=4FC3F7&center=true&vCenter=true&width=720&height=40&lines=%F0%9F%A7%BE+ERP+%26+accounting+systems;%F0%9F%9B%92+POS+%26+inventory+for+any+shop;%F0%9F%93%85+Booking+%26+reservation+platforms;%F0%9F%93%B1+iOS+%26+Android+apps;%F0%9F%93%8A+Admin+dashboards+%26+reports;%F0%9F%8C%8D+Websites+in+Kurdish%2C+Arabic+%26+English" alt="What I build" />
 </p>
-<p align="center">
-  <b>Backend</b><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,spring,prisma,postgres,mysql,sqlite,redis&perline=10" alt="Backend" />
-</p>
-<p align="center">
-  <b>Frontend, mobile & desktop</b><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,flutter,electron,tauri&perline=8" alt="Frontend, mobile and desktop" />
-</p>
-<p align="center">
-  <b>DevOps & tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,cloudflare,firebase,githubactions,git,vercel,netlify&perline=9" alt="DevOps and tools" />
-</p>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">🧩<br/><b>Idea to launch</b><br/><sub>Plan, design, build and deploy</sub></td>
+<td align="center" width="25%">🌍<br/><b>Three languages</b><br/><sub>Full right-to-left layouts</sub></td>
+<td align="center" width="25%">🔐<br/><b>Secure by default</b><br/><sub>Roles, 2FA, audit logs</sub></td>
+<td align="center" width="25%">🚀<br/><b>Real production</b><br/><sub>Servers, backups, monitoring</sub></td>
+</tr>
+</table>
 
 ---
 
